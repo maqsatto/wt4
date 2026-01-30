@@ -1,0 +1,324 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: #f4f5f7;
+  color: #111;
+}
+
+/* ===== TOP BAR ===== */
+.topbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #111;
+}
+
+.brand {
+  display: flex;
+  gap: 16px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  background: #111;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.brand p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* ===== RIGHT CLUSTER ===== */
+.rightCluster {
+  display: flex;
+  gap: 12px;
+}
+
+.pill,
+.toggle {
+  border: 2px solid #111;
+  padding: 8px 12px;
+  font-size: 12px;
+  background: #fff;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #111;
+}
+
+/* Toggle */
+.switch {
+  width: 42px;
+  height: 20px;
+  border: 2px solid #111;
+  position: relative;
+  cursor: pointer;
+}
+
+.knob {
+  width: 16px;
+  height: 16px;
+  background: #111;
+  position: absolute;
+  top: 1px;
+  left: 1px;
+}
+
+[data-theme="light"] .knob {
+  left: 21px;
+}
+
+/* ===== LAYOUT ===== */
+.wrap {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 960px) {
+  .wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: #fff;
+  border: 2px solid #111;
+  padding: 20px;
+}
+
+.card::before {
+  display: none;
+}
+
+/* ===== TITLES ===== */
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hint {
+  font-size: 11px;
+  color: #666;
+}
+
+/* ===== CONTROLS ===== */
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #111;
+  background: #fff;
+  font-size: 13px;
+}
+
+select:focus,
+input:focus {
+  outline: none;
+  background: #f0f0f0;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 520px) {
+  .row2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== BUTTONS ===== */
+.btnRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 520px) {
+  .btnRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.btn {
+  padding: 12px;
+  border: 2px solid #111;
+  background: #111;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btnSecondary {
+  background: #fff;
+  color: #111;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.spinner {
+  display: none;
+}
+
+/* ===== METRICS ===== */
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.metric {
+  border: 2px solid #111;
+  padding: 12px;
+}
+
+.metric .k {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #555;
+}
+
+.metric .v {
+  margin-top: 6px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.badge {
+  border: 1px solid #111;
+  padding: 1px 6px;
+  font-size: 10px;
+}
+
+/* ===== STATUS ===== */
+.status {
+  border: 2px dashed #111;
+  padding: 10px;
+  font-size: 12px;
+}
+
+/* ===== CHART ===== */
+.chart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.chartTitle {
+  margin: 0;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.chart-sub {
+  font-size: 12px;
+  color: #666;
+}
+
+.chart-wrap {
+  margin-top: 12px;
+  border: 2px solid #111;
+  padding: 8px;
+  height: 480px;
+}
+
+/* ===== FOOT ===== */
+.foot {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #666;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== LEGEND ===== */
+.legendBox {
+  border: 2px solid #111;
+  padding: 12px;
+}
+
+.legendRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #111;
+}
+
+.legendRow:last-child {
+  border-bottom: none;
+}
+
+.legendKey {
+  border: 1px solid #111;
+  padding: 2px 6px;
+  font-size: 10px;
+}
+
+.legendName {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.legendDesc {
+  font-size: 12px;
+  color: #555;
+}
+
+.legendUnit {
+  font-size: 12px;
+}
